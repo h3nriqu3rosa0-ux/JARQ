@@ -1,5 +1,4 @@
 # JARQ
-Projeto vibe code
- antes de usar use
+use
  pip install groq
  pip install openai
